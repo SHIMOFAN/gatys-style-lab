@@ -1,0 +1,6 @@
+scipy
+lpips
+scikit-image
+scikit-learn
+tqdm
+gdown

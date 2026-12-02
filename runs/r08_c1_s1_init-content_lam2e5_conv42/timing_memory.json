@@ -1,0 +1,19 @@
+{
+  "run_id": "r08_c1_s1_init-content_lam2e5_conv42",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda_available": true,
+  "image_wh": [
+    400,
+    267
+  ],
+  "total_steps": 2000,
+  "model_load_sec": 0.921,
+  "target_precompute_sec": 0.0171,
+  "pure_optim_sec": 39.6113,
+  "avg_step_ms": 19.8056,
+  "total_wall_sec": 42.6696,
+  "io_included_in_pure_optim": false,
+  "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+  "peak_memory_allocated_mib": 367.33,
+  "peak_memory_reserved_mib": 526.0
+}

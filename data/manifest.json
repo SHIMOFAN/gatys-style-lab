@@ -1,0 +1,77 @@
+{
+  "retrieved_date": "2026-12-02",
+  "images": [
+    {
+      "title": "Harvard University Widener Library.jpg",
+      "artist": "Joseph Williams",
+      "collection": "Wikimedia Commons",
+      "collection_id": "File:Harvard_University_Widener_Library.jpg",
+      "source_api_url": "https://commons.wikimedia.org/w/api.php",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Harvard_University_Widener_Library.jpg",
+      "direct_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Harvard_University_Widener_Library.jpg/1280px-Harvard_University_Widener_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "retrieved_date": "2026-12-02",
+      "original_size_wh": [
+        1280,
+        854
+      ],
+      "key": "C1",
+      "role": "content",
+      "local_raw_path": "data/raw/c1_content.jpg"
+    },
+    {
+      "title": "The Great Wave off Kanagawa.jpg",
+      "artist": "After Katsushika Hokusai",
+      "collection": "Wikimedia Commons",
+      "collection_id": "File:The_Great_Wave_off_Kanagawa.jpg",
+      "source_api_url": "https://commons.wikimedia.org/w/api.php",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg",
+      "direct_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/1280px-The_Great_Wave_off_Kanagawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "retrieved_date": "2026-12-02",
+      "original_size_wh": [
+        1280,
+        883
+      ],
+      "key": "S1",
+      "role": "style",
+      "local_raw_path": "data/raw/s1_hokusai_24645.jpg"
+    },
+    {
+      "title": "A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg",
+      "artist": "Georges Seurat",
+      "collection": "Wikimedia Commons",
+      "collection_id": "File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+      "source_api_url": "https://commons.wikimedia.org/w/api.php",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+      "direct_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "retrieved_date": "2026-12-02",
+      "original_size_wh": [
+        1280,
+        852
+      ],
+      "key": "S2",
+      "role": "style",
+      "local_raw_path": "data/raw/s2_seurat_27992.jpg"
+    },
+    {
+      "title": "Vincent van Gogh - The Bedroom - 1926.417 - Art Institute of Chicago.jpg",
+      "artist": "Vincent van Gogh",
+      "collection": "Wikimedia Commons",
+      "collection_id": "File:Vincent van Gogh - The Bedroom - 1926.417 - Art Institute of Chicago.jpg",
+      "source_api_url": "https://commons.wikimedia.org/w/api.php",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Bedroom_-_1926.417_-_Art_Institute_of_Chicago.jpg",
+      "direct_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vincent_van_Gogh_-_The_Bedroom_-_1926.417_-_Art_Institute_of_Chicago.jpg/1280px-Vincent_van_Gogh_-_The_Bedroom_-_1926.417_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "retrieved_date": "2026-12-02",
+      "original_size_wh": [
+        1280,
+        1005
+      ],
+      "key": "S3",
+      "role": "style",
+      "local_raw_path": "data/raw/s3_vangogh_28560.jpg"
+    }
+  ]
+}

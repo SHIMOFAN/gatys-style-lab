@@ -1,0 +1,156 @@
+[
+  {
+    "run_id": "r01_c1_s1_init-content_lam2e5_c5",
+    "purpose": "Baseline (C1-S1, content init, lambda=200000, 5 layers)",
+    "init_mode": "content",
+    "style_weight": 200000.0,
+    "content_layers": [
+      "conv1_1",
+      "conv2_1",
+      "conv3_1",
+      "conv4_1",
+      "conv5_1"
+    ],
+    "content_processed": "runs\\r01_c1_s1_init-content_lam2e5_c5\\images\\input_content_processed.png",
+    "style_processed": "runs\\r01_c1_s1_init-content_lam2e5_c5\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r01_c1_s1_init-content_lam2e5_c5\\images\\step_0500.png",
+    "stylized_1000": "runs\\r01_c1_s1_init-content_lam2e5_c5\\images\\step_1000.png",
+    "stylized_2000": "runs\\r01_c1_s1_init-content_lam2e5_c5\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r02_c1_s2_init-content_lam2e5_c5",
+    "purpose": "Style S2 (Seurat)",
+    "init_mode": "content",
+    "style_weight": 200000.0,
+    "content_layers": [
+      "conv1_1",
+      "conv2_1",
+      "conv3_1",
+      "conv4_1",
+      "conv5_1"
+    ],
+    "content_processed": "runs\\r02_c1_s2_init-content_lam2e5_c5\\images\\input_content_processed.png",
+    "style_processed": "runs\\r02_c1_s2_init-content_lam2e5_c5\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r02_c1_s2_init-content_lam2e5_c5\\images\\step_0500.png",
+    "stylized_1000": "runs\\r02_c1_s2_init-content_lam2e5_c5\\images\\step_1000.png",
+    "stylized_2000": "runs\\r02_c1_s2_init-content_lam2e5_c5\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r03_c1_s3_init-content_lam2e5_c5",
+    "purpose": "Style S3 (Van Gogh)",
+    "init_mode": "content",
+    "style_weight": 200000.0,
+    "content_layers": [
+      "conv1_1",
+      "conv2_1",
+      "conv3_1",
+      "conv4_1",
+      "conv5_1"
+    ],
+    "content_processed": "runs\\r03_c1_s3_init-content_lam2e5_c5\\images\\input_content_processed.png",
+    "style_processed": "runs\\r03_c1_s3_init-content_lam2e5_c5\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r03_c1_s3_init-content_lam2e5_c5\\images\\step_0500.png",
+    "stylized_1000": "runs\\r03_c1_s3_init-content_lam2e5_c5\\images\\step_1000.png",
+    "stylized_2000": "runs\\r03_c1_s3_init-content_lam2e5_c5\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r04_c1_s1_init-style_lam2e5_c5",
+    "purpose": "Init ablation: style init",
+    "init_mode": "style",
+    "style_weight": 200000.0,
+    "content_layers": [
+      "conv1_1",
+      "conv2_1",
+      "conv3_1",
+      "conv4_1",
+      "conv5_1"
+    ],
+    "content_processed": "runs\\r04_c1_s1_init-style_lam2e5_c5\\images\\input_content_processed.png",
+    "style_processed": "runs\\r04_c1_s1_init-style_lam2e5_c5\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r04_c1_s1_init-style_lam2e5_c5\\images\\step_0500.png",
+    "stylized_1000": "runs\\r04_c1_s1_init-style_lam2e5_c5\\images\\step_1000.png",
+    "stylized_2000": "runs\\r04_c1_s1_init-style_lam2e5_c5\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r05_c1_s1_init-noise_lam2e5_c5",
+    "purpose": "Init ablation: U(0,1) noise init",
+    "init_mode": "noise",
+    "style_weight": 200000.0,
+    "content_layers": [
+      "conv1_1",
+      "conv2_1",
+      "conv3_1",
+      "conv4_1",
+      "conv5_1"
+    ],
+    "content_processed": "runs\\r05_c1_s1_init-noise_lam2e5_c5\\images\\input_content_processed.png",
+    "style_processed": "runs\\r05_c1_s1_init-noise_lam2e5_c5\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r05_c1_s1_init-noise_lam2e5_c5\\images\\step_0500.png",
+    "stylized_1000": "runs\\r05_c1_s1_init-noise_lam2e5_c5\\images\\step_1000.png",
+    "stylized_2000": "runs\\r05_c1_s1_init-noise_lam2e5_c5\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r06_c1_s1_init-content_lam1e4_c5",
+    "purpose": "Weight ablation: lambda=10000 (weak)",
+    "init_mode": "content",
+    "style_weight": 10000.0,
+    "content_layers": [
+      "conv1_1",
+      "conv2_1",
+      "conv3_1",
+      "conv4_1",
+      "conv5_1"
+    ],
+    "content_processed": "runs\\r06_c1_s1_init-content_lam1e4_c5\\images\\input_content_processed.png",
+    "style_processed": "runs\\r06_c1_s1_init-content_lam1e4_c5\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r06_c1_s1_init-content_lam1e4_c5\\images\\step_0500.png",
+    "stylized_1000": "runs\\r06_c1_s1_init-content_lam1e4_c5\\images\\step_1000.png",
+    "stylized_2000": "runs\\r06_c1_s1_init-content_lam1e4_c5\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r07_c1_s1_init-content_lam5e6_c5",
+    "purpose": "Weight ablation: lambda=5000000 (strong)",
+    "init_mode": "content",
+    "style_weight": 5000000.0,
+    "content_layers": [
+      "conv1_1",
+      "conv2_1",
+      "conv3_1",
+      "conv4_1",
+      "conv5_1"
+    ],
+    "content_processed": "runs\\r07_c1_s1_init-content_lam5e6_c5\\images\\input_content_processed.png",
+    "style_processed": "runs\\r07_c1_s1_init-content_lam5e6_c5\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r07_c1_s1_init-content_lam5e6_c5\\images\\step_0500.png",
+    "stylized_1000": "runs\\r07_c1_s1_init-content_lam5e6_c5\\images\\step_1000.png",
+    "stylized_2000": "runs\\r07_c1_s1_init-content_lam5e6_c5\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r08_c1_s1_init-content_lam2e5_conv42",
+    "purpose": "Content layer ablation: single deep conv4_2 (idx 21)",
+    "init_mode": "content",
+    "style_weight": 200000.0,
+    "content_layers": [
+      "conv4_2"
+    ],
+    "content_processed": "runs\\r08_c1_s1_init-content_lam2e5_conv42\\images\\input_content_processed.png",
+    "style_processed": "runs\\r08_c1_s1_init-content_lam2e5_conv42\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r08_c1_s1_init-content_lam2e5_conv42\\images\\step_0500.png",
+    "stylized_1000": "runs\\r08_c1_s1_init-content_lam2e5_conv42\\images\\step_1000.png",
+    "stylized_2000": "runs\\r08_c1_s1_init-content_lam2e5_conv42\\images\\step_2000.png"
+  },
+  {
+    "run_id": "r09_c1_s1_init-content_lam2e5_conv22",
+    "purpose": "Content layer ablation: single shallow conv2_2 (idx 7)",
+    "init_mode": "content",
+    "style_weight": 200000.0,
+    "content_layers": [
+      "conv2_2"
+    ],
+    "content_processed": "runs\\r09_c1_s1_init-content_lam2e5_conv22\\images\\input_content_processed.png",
+    "style_processed": "runs\\r09_c1_s1_init-content_lam2e5_conv22\\images\\input_style_processed.png",
+    "stylized_500": "runs\\r09_c1_s1_init-content_lam2e5_conv22\\images\\step_0500.png",
+    "stylized_1000": "runs\\r09_c1_s1_init-content_lam2e5_conv22\\images\\step_1000.png",
+    "stylized_2000": "runs\\r09_c1_s1_init-content_lam2e5_conv22\\images\\step_2000.png"
+  }
+]

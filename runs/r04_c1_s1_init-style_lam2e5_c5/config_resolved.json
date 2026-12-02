@@ -1,0 +1,104 @@
+{
+  "run_id": "r04_c1_s1_init-style_lam2e5_c5",
+  "content_path": "data/raw/c1_content.jpg",
+  "style_path": "data/raw/s1_hokusai_24645.jpg",
+  "max_side": 400,
+  "preprocessing": {
+    "max_side": 400,
+    "resample": "BICUBIC",
+    "content_original_wh": [
+      1280,
+      854
+    ],
+    "content_final_wh": [
+      400,
+      267
+    ],
+    "style_alignment": {
+      "original_size_wh": [
+        1280,
+        883
+      ],
+      "scaled_cover_size_wh": [
+        400,
+        276
+      ],
+      "crop_box_ltrb": [
+        0,
+        4,
+        400,
+        271
+      ],
+      "final_size_wh": [
+        400,
+        267
+      ]
+    }
+  },
+  "init_mode": "style",
+  "noise_distribution": null,
+  "vgg_weights": "VGG19_Weights.IMAGENET1K_V1",
+  "extract_position": "pre-ReLU (inplace=False + clone)",
+  "content_layers": [
+    {
+      "index": 0,
+      "name": "conv1_1"
+    },
+    {
+      "index": 5,
+      "name": "conv2_1"
+    },
+    {
+      "index": 10,
+      "name": "conv3_1"
+    },
+    {
+      "index": 19,
+      "name": "conv4_1"
+    },
+    {
+      "index": 28,
+      "name": "conv5_1"
+    }
+  ],
+  "style_layers": [
+    {
+      "index": 0,
+      "name": "conv1_1"
+    },
+    {
+      "index": 5,
+      "name": "conv2_1"
+    },
+    {
+      "index": 10,
+      "name": "conv3_1"
+    },
+    {
+      "index": 19,
+      "name": "conv4_1"
+    },
+    {
+      "index": 28,
+      "name": "conv5_1"
+    }
+  ],
+  "style_weight": 200000.0,
+  "loss_formula": "L = L_c + lambda * L_s; Gram_norm = G / (C * H * W); MSE mean reduction",
+  "optimizer": "Adam",
+  "lr": 0.003,
+  "betas": [
+    0.5,
+    0.999
+  ],
+  "total_steps": 2000,
+  "seed": 2026,
+  "log_every": 10,
+  "snapshot_steps": [
+    0,
+    500,
+    1000,
+    2000
+  ],
+  "save_features": false
+}

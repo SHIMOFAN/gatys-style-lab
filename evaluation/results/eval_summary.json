@@ -1,0 +1,125 @@
+{
+  "protocol": "StyleID d4ea655d (eval_artfid.py --mode art_fid --content_metric lpips)",
+  "small_sample_note": "n=3 yields sample covariance rank <= 2 in 2048-D Inception space; FID_art and ArtFID are pipeline checks only.",
+  "per_image": [
+    {
+      "run_id": "r01_c1_s1_init-content_lam2e5_c5",
+      "step": 500,
+      "lpips_alex": 0.271483,
+      "cfsd_relu3_1": 0.504401
+    },
+    {
+      "run_id": "r01_c1_s1_init-content_lam2e5_c5",
+      "step": 1000,
+      "lpips_alex": 0.301116,
+      "cfsd_relu3_1": 0.539176
+    },
+    {
+      "run_id": "r01_c1_s1_init-content_lam2e5_c5",
+      "step": 2000,
+      "lpips_alex": 0.34817,
+      "cfsd_relu3_1": 0.590897
+    },
+    {
+      "run_id": "r02_c1_s2_init-content_lam2e5_c5",
+      "step": 500,
+      "lpips_alex": 0.245718,
+      "cfsd_relu3_1": 0.148421
+    },
+    {
+      "run_id": "r02_c1_s2_init-content_lam2e5_c5",
+      "step": 1000,
+      "lpips_alex": 0.274624,
+      "cfsd_relu3_1": 0.146433
+    },
+    {
+      "run_id": "r02_c1_s2_init-content_lam2e5_c5",
+      "step": 2000,
+      "lpips_alex": 0.301268,
+      "cfsd_relu3_1": 0.142357
+    },
+    {
+      "run_id": "r03_c1_s3_init-content_lam2e5_c5",
+      "step": 500,
+      "lpips_alex": 0.261291,
+      "cfsd_relu3_1": 0.158352
+    },
+    {
+      "run_id": "r03_c1_s3_init-content_lam2e5_c5",
+      "step": 1000,
+      "lpips_alex": 0.29776,
+      "cfsd_relu3_1": 0.152754
+    },
+    {
+      "run_id": "r03_c1_s3_init-content_lam2e5_c5",
+      "step": 2000,
+      "lpips_alex": 0.326571,
+      "cfsd_relu3_1": 0.150628
+    },
+    {
+      "run_id": "r04_c1_s1_init-style_lam2e5_c5",
+      "step": 2000,
+      "lpips_alex": 0.636939,
+      "cfsd_relu3_1": 0.820319
+    },
+    {
+      "run_id": "r05_c1_s1_init-noise_lam2e5_c5",
+      "step": 2000,
+      "lpips_alex": 0.654463,
+      "cfsd_relu3_1": 0.718304
+    },
+    {
+      "run_id": "r06_c1_s1_init-content_lam1e4_c5",
+      "step": 2000,
+      "lpips_alex": 0.214807,
+      "cfsd_relu3_1": 0.264258
+    },
+    {
+      "run_id": "r07_c1_s1_init-content_lam5e6_c5",
+      "step": 2000,
+      "lpips_alex": 0.390731,
+      "cfsd_relu3_1": 0.798577
+    },
+    {
+      "run_id": "r08_c1_s1_init-content_lam2e5_conv42",
+      "step": 2000,
+      "lpips_alex": 0.368497,
+      "cfsd_relu3_1": 0.707312
+    },
+    {
+      "run_id": "r09_c1_s1_init-content_lam2e5_conv22",
+      "step": 2000,
+      "lpips_alex": 0.384294,
+      "cfsd_relu3_1": 0.780166
+    }
+  ],
+  "group_artfid": [
+    {
+      "group": "r01_r02_r03_n3",
+      "step": 500,
+      "n_samples": 3,
+      "lpips_mean": 0.259497,
+      "cfsd_mean": 0.270391,
+      "fid_art": 31.758659,
+      "artfid": 41.259443
+    },
+    {
+      "group": "r01_r02_r03_n3",
+      "step": 1000,
+      "n_samples": 3,
+      "lpips_mean": 0.291167,
+      "cfsd_mean": 0.279454,
+      "fid_art": 30.799392,
+      "artfid": 41.058315
+    },
+    {
+      "group": "r01_r02_r03_n3",
+      "step": 2000,
+      "n_samples": 3,
+      "lpips_mean": 0.325336,
+      "cfsd_mean": 0.294627,
+      "fid_art": 26.017816,
+      "artfid": 35.807693
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "max_side": 400,
+  "image_wh": [
+    400,
+    267
+  ],
+  "uncached": {
+    "cached": false,
+    "precompute_sec": 0.0,
+    "bench_steps": 100,
+    "optim_sec": 3.915577,
+    "avg_step_ms": 39.1558,
+    "peak_memory_allocated_mib": 440.68,
+    "final_losses": {
+      "content": 284.724609375,
+      "style_raw": 0.003216315759345889,
+      "style_weighted": 643.2631225585938,
+      "total": 927.9877319335938
+    }
+  },
+  "cached": {
+    "cached": true,
+    "precompute_sec": 0.017117,
+    "bench_steps": 100,
+    "optim_sec": 2.230586,
+    "avg_step_ms": 22.3059,
+    "peak_memory_allocated_mib": 440.97,
+    "final_losses": {
+      "content": 284.724609375,
+      "style_raw": 0.003216315759345889,
+      "style_weighted": 643.2631225585938,
+      "total": 927.9877319335938
+    }
+  },
+  "speedup_ratio": 1.755,
+  "max_abs_x_diff": 0.0,
+  "abs_loss_diff": {
+    "content": 0.0,
+    "style_raw": 0.0,
+    "style_weighted": 0.0,
+    "total": 0.0
+  }
+}

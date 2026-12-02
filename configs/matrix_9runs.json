@@ -1,0 +1,105 @@
+{
+  "common": {
+    "max_side": 400,
+    "optimizer": "Adam",
+    "lr": 0.003,
+    "betas": [0.5, 0.999],
+    "seed": 2026,
+    "total_steps": 2000,
+    "log_every": 10,
+    "snapshot_steps": [0, 500, 1000, 2000],
+    "style_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"]
+  },
+  "runs": [
+    {
+      "run_id": "r01_c1_s1_init-content_lam2e5_c5",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s1_hokusai_24645.jpg",
+      "init_mode": "content",
+      "style_weight": 200000.0,
+      "content_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"],
+      "save_features": true,
+      "purpose": "Baseline (C1-S1, content init, lambda=200000, 5 layers)"
+    },
+    {
+      "run_id": "r02_c1_s2_init-content_lam2e5_c5",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s2_seurat_27992.jpg",
+      "init_mode": "content",
+      "style_weight": 200000.0,
+      "content_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"],
+      "save_features": false,
+      "purpose": "Style S2 (Seurat)"
+    },
+    {
+      "run_id": "r03_c1_s3_init-content_lam2e5_c5",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s3_vangogh_28560.jpg",
+      "init_mode": "content",
+      "style_weight": 200000.0,
+      "content_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"],
+      "save_features": false,
+      "purpose": "Style S3 (Van Gogh)"
+    },
+    {
+      "run_id": "r04_c1_s1_init-style_lam2e5_c5",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s1_hokusai_24645.jpg",
+      "init_mode": "style",
+      "style_weight": 200000.0,
+      "content_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"],
+      "save_features": false,
+      "purpose": "Init ablation: style init"
+    },
+    {
+      "run_id": "r05_c1_s1_init-noise_lam2e5_c5",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s1_hokusai_24645.jpg",
+      "init_mode": "noise",
+      "style_weight": 200000.0,
+      "content_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"],
+      "save_features": false,
+      "purpose": "Init ablation: U(0,1) noise init"
+    },
+    {
+      "run_id": "r06_c1_s1_init-content_lam1e4_c5",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s1_hokusai_24645.jpg",
+      "init_mode": "content",
+      "style_weight": 10000.0,
+      "content_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"],
+      "save_features": false,
+      "purpose": "Weight ablation: lambda=10000 (weak)"
+    },
+    {
+      "run_id": "r07_c1_s1_init-content_lam5e6_c5",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s1_hokusai_24645.jpg",
+      "init_mode": "content",
+      "style_weight": 5000000.0,
+      "content_layers": ["conv1_1", "conv2_1", "conv3_1", "conv4_1", "conv5_1"],
+      "save_features": false,
+      "purpose": "Weight ablation: lambda=5000000 (strong)"
+    },
+    {
+      "run_id": "r08_c1_s1_init-content_lam2e5_conv42",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s1_hokusai_24645.jpg",
+      "init_mode": "content",
+      "style_weight": 200000.0,
+      "content_layers": ["conv4_2"],
+      "save_features": false,
+      "purpose": "Content layer ablation: single deep conv4_2 (idx 21)"
+    },
+    {
+      "run_id": "r09_c1_s1_init-content_lam2e5_conv22",
+      "content": "data/raw/c1_content.jpg",
+      "style": "data/raw/s1_hokusai_24645.jpg",
+      "init_mode": "content",
+      "style_weight": 200000.0,
+      "content_layers": ["conv2_2"],
+      "save_features": false,
+      "purpose": "Content layer ablation: single shallow conv2_2 (idx 7)"
+    }
+  ]
+}

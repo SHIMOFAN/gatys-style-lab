@@ -1,0 +1,245 @@
+[
+  {
+    "timing_memory": {
+      "run_id": "r01_c1_s1_init-content_lam2e5_c5",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 1.0853,
+      "target_precompute_sec": 0.4189,
+      "pure_optim_sec": 43.8613,
+      "avg_step_ms": 21.9306,
+      "total_wall_sec": 53.8232,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 436.61,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 293.1692810058594,
+      "style_raw": 0.0006355940131470561,
+      "style_weighted": 127.11880493164062,
+      "total": 420.2880859375
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r02_c1_s2_init-content_lam2e5_c5",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 1.2436,
+      "target_precompute_sec": 0.2038,
+      "pure_optim_sec": 43.6354,
+      "avg_step_ms": 21.8177,
+      "total_wall_sec": 47.4427,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 436.42,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 147.09132385253906,
+      "style_raw": 0.0002519106783438474,
+      "style_weighted": 50.382137298583984,
+      "total": 197.4734649658203
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r03_c1_s3_init-content_lam2e5_c5",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 0.8739,
+      "target_precompute_sec": 0.0171,
+      "pure_optim_sec": 43.5649,
+      "avg_step_ms": 21.7825,
+      "total_wall_sec": 46.7694,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 436.42,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 159.16331481933594,
+      "style_raw": 0.00043058759183622897,
+      "style_weighted": 86.11751556396484,
+      "total": 245.28082275390625
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r04_c1_s1_init-style_lam2e5_c5",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 1.0088,
+      "target_precompute_sec": 0.0171,
+      "pure_optim_sec": 43.5968,
+      "avg_step_ms": 21.7984,
+      "total_wall_sec": 47.0708,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 436.42,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 425.89080810546875,
+      "style_raw": 0.0002446881262585521,
+      "style_weighted": 48.937625885009766,
+      "total": 474.82843017578125
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r05_c1_s1_init-noise_lam2e5_c5",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 0.9795,
+      "target_precompute_sec": 0.0171,
+      "pure_optim_sec": 43.4933,
+      "avg_step_ms": 21.7467,
+      "total_wall_sec": 46.8529,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 436.42,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 506.64703369140625,
+      "style_raw": 0.0009237006306648254,
+      "style_weighted": 184.74012756347656,
+      "total": 691.3871459960938
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r06_c1_s1_init-content_lam1e4_c5",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 0.9095,
+      "target_precompute_sec": 0.0171,
+      "pure_optim_sec": 43.4902,
+      "avg_step_ms": 21.7451,
+      "total_wall_sec": 46.7416,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 436.42,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 125.88099670410156,
+      "style_raw": 0.004675950389355421,
+      "style_weighted": 46.75950241088867,
+      "total": 172.6405029296875
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r07_c1_s1_init-content_lam5e6_c5",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 1.1219,
+      "target_precompute_sec": 0.0171,
+      "pure_optim_sec": 43.5218,
+      "avg_step_ms": 21.7609,
+      "total_wall_sec": 46.97,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 436.42,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 439.4209899902344,
+      "style_raw": 0.0003402810252737254,
+      "style_weighted": 1701.4051513671875,
+      "total": 2140.826171875
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r08_c1_s1_init-content_lam2e5_conv42",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 0.921,
+      "target_precompute_sec": 0.0171,
+      "pure_optim_sec": 39.6113,
+      "avg_step_ms": 19.8056,
+      "total_wall_sec": 42.6696,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 367.33,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 104.9770278930664,
+      "style_raw": 0.00045096149551682174,
+      "style_weighted": 90.19229888916016,
+      "total": 195.16932678222656
+    }
+  },
+  {
+    "timing_memory": {
+      "run_id": "r09_c1_s1_init-content_lam2e5_conv22",
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_available": true,
+      "image_wh": [
+        400,
+        267
+      ],
+      "total_steps": 2000,
+      "model_load_sec": 0.5573,
+      "target_precompute_sec": 0.0172,
+      "pure_optim_sec": 40.2645,
+      "avg_step_ms": 20.1322,
+      "total_wall_sec": 42.987,
+      "io_included_in_pure_optim": false,
+      "reset_peak_memory_point": "Immediately before optimization step 1, after target precompute & step 0 snapshot",
+      "peak_memory_allocated_mib": 392.21,
+      "peak_memory_reserved_mib": 526.0
+    },
+    "step_2000": {
+      "content": 29.005634307861328,
+      "style_raw": 0.000328709720633924,
+      "style_weighted": 65.741943359375,
+      "total": 94.74757385253906
+    }
+  }
+]

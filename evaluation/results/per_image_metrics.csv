@@ -1,0 +1,16 @@
+run_id,step,lpips_alex,cfsd_relu3_1
+r01_c1_s1_init-content_lam2e5_c5,500,0.271483,0.504401
+r01_c1_s1_init-content_lam2e5_c5,1000,0.301116,0.539176
+r01_c1_s1_init-content_lam2e5_c5,2000,0.34817,0.590897
+r02_c1_s2_init-content_lam2e5_c5,500,0.245718,0.148421
+r02_c1_s2_init-content_lam2e5_c5,1000,0.274624,0.146433
+r02_c1_s2_init-content_lam2e5_c5,2000,0.301268,0.142357
+r03_c1_s3_init-content_lam2e5_c5,500,0.261291,0.158352
+r03_c1_s3_init-content_lam2e5_c5,1000,0.29776,0.152754
+r03_c1_s3_init-content_lam2e5_c5,2000,0.326571,0.150628
+r04_c1_s1_init-style_lam2e5_c5,2000,0.636939,0.820319
+r05_c1_s1_init-noise_lam2e5_c5,2000,0.654463,0.718304
+r06_c1_s1_init-content_lam1e4_c5,2000,0.214807,0.264258
+r07_c1_s1_init-content_lam5e6_c5,2000,0.390731,0.798577
+r08_c1_s1_init-content_lam2e5_conv42,2000,0.368497,0.707312
+r09_c1_s1_init-content_lam2e5_conv22,2000,0.384294,0.780166

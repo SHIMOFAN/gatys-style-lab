@@ -1,0 +1,15 @@
+{
+  "python": "3.12.7",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "cuda_version": "12.6",
+  "cuda_available": true,
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "tensorboard": "2.21.0",
+  "vgg19_weights": "VGG19_Weights.IMAGENET1K_V1",
+  "driver_version": "561.17",
+  "vgg19_checkpoint": "vgg19-dcbb9e9d.pth"
+}
