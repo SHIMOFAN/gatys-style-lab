@@ -2,8 +2,6 @@
 
 > PyTorch 5-layer Gatys Neural Style Transfer implementation with strict pre-ReLU feature extraction, external linear weight calibration, full 9-run ablation matrix, TensorBoard logging, target caching benchmark, and ArtFID / LPIPS / CFSD evaluation.
 
-![Pipeline Architecture](figures/fig1_architecture_pipeline.png)
-
 ---
 
 ## Highlights & Engineering Guarantees
