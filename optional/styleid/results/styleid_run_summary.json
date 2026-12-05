@@ -1,0 +1,432 @@
+{
+  "env": {
+    "python": "3.12.7",
+    "torch": "2.14.1+cu126",
+    "diffusers": "0.43.0",
+    "transformers": "5.26.0",
+    "cuda_version": "12.6",
+    "cuda_available": true,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "model_id": "CompVis/stable-diffusion-v1-4",
+    "revision": "fp16-cast",
+    "dtype": "torch.float16",
+    "native_resolution": [
+      512,
+      512
+    ],
+    "ddim_steps": 50,
+    "injection_layers": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cpu_offload_qkv_cache": true,
+    "model_load_sec": 2.45
+  },
+  "peak_memory_allocated_mib": 2678.92,
+  "peak_memory_reserved_mib": 3444.0,
+  "core_pairs": [
+    {
+      "pair_id": "c1_s1",
+      "gamma": 0.75,
+      "T": 1.5,
+      "content_inv_sec": 5.48,
+      "style_inv_sec": 5.18,
+      "sample_sec": 5.91,
+      "cache_mib_per_image": 1500.0,
+      "stylized_path": "optional/styleid/results/core_pairs/stylized/c1_s1_g75.png"
+    },
+    {
+      "pair_id": "c1_s1_high_style",
+      "gamma": 0.3,
+      "T": 1.5,
+      "content_inv_sec": 5.48,
+      "style_inv_sec": 5.18,
+      "sample_sec": 5.93,
+      "cache_mib_per_image": 1500.0,
+      "stylized_path": "optional/styleid/results/core_pairs/stylized/c1_s1_g30.png"
+    },
+    {
+      "pair_id": "c1_s2",
+      "gamma": 0.75,
+      "T": 1.5,
+      "content_inv_sec": 5.48,
+      "style_inv_sec": 5.24,
+      "sample_sec": 5.9,
+      "cache_mib_per_image": 1500.0,
+      "stylized_path": "optional/styleid/results/core_pairs/stylized/c1_s2_g75.png"
+    },
+    {
+      "pair_id": "c1_s3",
+      "gamma": 0.75,
+      "T": 1.5,
+      "content_inv_sec": 5.48,
+      "style_inv_sec": 5.16,
+      "sample_sec": 5.88,
+      "cache_mib_per_image": 1500.0,
+      "stylized_path": "optional/styleid/results/core_pairs/stylized/c1_s3_g75.png"
+    }
+  ],
+  "coco_wikiart_50": {
+    "num_pairs": 50,
+    "mean_inversion_sec": 5.36,
+    "mean_sample_sec": 5.93,
+    "total_inversion_sec": 80.44,
+    "total_sample_sec": 296.36,
+    "mean_cache_mib_per_image": 1500.0,
+    "pairs": [
+      {
+        "pair_id": "c01_s01",
+        "content_key": "COCO_01",
+        "style_key": "WIKI_01",
+        "sample_sec": 6.03,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c01_s01.png"
+      },
+      {
+        "pair_id": "c01_s02",
+        "content_key": "COCO_01",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.93,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c01_s02.png"
+      },
+      {
+        "pair_id": "c01_s03",
+        "content_key": "COCO_01",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.96,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c01_s03.png"
+      },
+      {
+        "pair_id": "c01_s04",
+        "content_key": "COCO_01",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.91,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c01_s04.png"
+      },
+      {
+        "pair_id": "c01_s05",
+        "content_key": "COCO_01",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c01_s05.png"
+      },
+      {
+        "pair_id": "c02_s01",
+        "content_key": "COCO_02",
+        "style_key": "WIKI_01",
+        "sample_sec": 6.22,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c02_s01.png"
+      },
+      {
+        "pair_id": "c02_s02",
+        "content_key": "COCO_02",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c02_s02.png"
+      },
+      {
+        "pair_id": "c02_s03",
+        "content_key": "COCO_02",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c02_s03.png"
+      },
+      {
+        "pair_id": "c02_s04",
+        "content_key": "COCO_02",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.86,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c02_s04.png"
+      },
+      {
+        "pair_id": "c02_s05",
+        "content_key": "COCO_02",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.86,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c02_s05.png"
+      },
+      {
+        "pair_id": "c03_s01",
+        "content_key": "COCO_03",
+        "style_key": "WIKI_01",
+        "sample_sec": 6.12,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c03_s01.png"
+      },
+      {
+        "pair_id": "c03_s02",
+        "content_key": "COCO_03",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c03_s02.png"
+      },
+      {
+        "pair_id": "c03_s03",
+        "content_key": "COCO_03",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c03_s03.png"
+      },
+      {
+        "pair_id": "c03_s04",
+        "content_key": "COCO_03",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c03_s04.png"
+      },
+      {
+        "pair_id": "c03_s05",
+        "content_key": "COCO_03",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.88,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c03_s05.png"
+      },
+      {
+        "pair_id": "c04_s01",
+        "content_key": "COCO_04",
+        "style_key": "WIKI_01",
+        "sample_sec": 5.99,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c04_s01.png"
+      },
+      {
+        "pair_id": "c04_s02",
+        "content_key": "COCO_04",
+        "style_key": "WIKI_02",
+        "sample_sec": 6.01,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c04_s02.png"
+      },
+      {
+        "pair_id": "c04_s03",
+        "content_key": "COCO_04",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.94,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c04_s03.png"
+      },
+      {
+        "pair_id": "c04_s04",
+        "content_key": "COCO_04",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.94,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c04_s04.png"
+      },
+      {
+        "pair_id": "c04_s05",
+        "content_key": "COCO_04",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.91,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c04_s05.png"
+      },
+      {
+        "pair_id": "c05_s01",
+        "content_key": "COCO_05",
+        "style_key": "WIKI_01",
+        "sample_sec": 6.0,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c05_s01.png"
+      },
+      {
+        "pair_id": "c05_s02",
+        "content_key": "COCO_05",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c05_s02.png"
+      },
+      {
+        "pair_id": "c05_s03",
+        "content_key": "COCO_05",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c05_s03.png"
+      },
+      {
+        "pair_id": "c05_s04",
+        "content_key": "COCO_05",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.91,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c05_s04.png"
+      },
+      {
+        "pair_id": "c05_s05",
+        "content_key": "COCO_05",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c05_s05.png"
+      },
+      {
+        "pair_id": "c06_s01",
+        "content_key": "COCO_06",
+        "style_key": "WIKI_01",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c06_s01.png"
+      },
+      {
+        "pair_id": "c06_s02",
+        "content_key": "COCO_06",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c06_s02.png"
+      },
+      {
+        "pair_id": "c06_s03",
+        "content_key": "COCO_06",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.89,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c06_s03.png"
+      },
+      {
+        "pair_id": "c06_s04",
+        "content_key": "COCO_06",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.89,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c06_s04.png"
+      },
+      {
+        "pair_id": "c06_s05",
+        "content_key": "COCO_06",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.91,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c06_s05.png"
+      },
+      {
+        "pair_id": "c07_s01",
+        "content_key": "COCO_07",
+        "style_key": "WIKI_01",
+        "sample_sec": 5.98,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c07_s01.png"
+      },
+      {
+        "pair_id": "c07_s02",
+        "content_key": "COCO_07",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.94,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c07_s02.png"
+      },
+      {
+        "pair_id": "c07_s03",
+        "content_key": "COCO_07",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.89,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c07_s03.png"
+      },
+      {
+        "pair_id": "c07_s04",
+        "content_key": "COCO_07",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c07_s04.png"
+      },
+      {
+        "pair_id": "c07_s05",
+        "content_key": "COCO_07",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.91,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c07_s05.png"
+      },
+      {
+        "pair_id": "c08_s01",
+        "content_key": "COCO_08",
+        "style_key": "WIKI_01",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c08_s01.png"
+      },
+      {
+        "pair_id": "c08_s02",
+        "content_key": "COCO_08",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c08_s02.png"
+      },
+      {
+        "pair_id": "c08_s03",
+        "content_key": "COCO_08",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.89,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c08_s03.png"
+      },
+      {
+        "pair_id": "c08_s04",
+        "content_key": "COCO_08",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c08_s04.png"
+      },
+      {
+        "pair_id": "c08_s05",
+        "content_key": "COCO_08",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c08_s05.png"
+      },
+      {
+        "pair_id": "c09_s01",
+        "content_key": "COCO_09",
+        "style_key": "WIKI_01",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c09_s01.png"
+      },
+      {
+        "pair_id": "c09_s02",
+        "content_key": "COCO_09",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.92,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c09_s02.png"
+      },
+      {
+        "pair_id": "c09_s03",
+        "content_key": "COCO_09",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.93,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c09_s03.png"
+      },
+      {
+        "pair_id": "c09_s04",
+        "content_key": "COCO_09",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c09_s04.png"
+      },
+      {
+        "pair_id": "c09_s05",
+        "content_key": "COCO_09",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c09_s05.png"
+      },
+      {
+        "pair_id": "c10_s01",
+        "content_key": "COCO_10",
+        "style_key": "WIKI_01",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c10_s01.png"
+      },
+      {
+        "pair_id": "c10_s02",
+        "content_key": "COCO_10",
+        "style_key": "WIKI_02",
+        "sample_sec": 5.89,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c10_s02.png"
+      },
+      {
+        "pair_id": "c10_s03",
+        "content_key": "COCO_10",
+        "style_key": "WIKI_03",
+        "sample_sec": 5.89,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c10_s03.png"
+      },
+      {
+        "pair_id": "c10_s04",
+        "content_key": "COCO_10",
+        "style_key": "WIKI_04",
+        "sample_sec": 5.9,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c10_s04.png"
+      },
+      {
+        "pair_id": "c10_s05",
+        "content_key": "COCO_10",
+        "style_key": "WIKI_05",
+        "sample_sec": 5.89,
+        "stylized_path": "optional/styleid/results/coco_wikiart_50/images/c10_s05.png"
+      }
+    ]
+  }
+}

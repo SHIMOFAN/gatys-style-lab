@@ -3,5 +3,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 evaluation/checkpoints/
+optional/styleid/.venv/
+optional/styleid/cache/
+*.ckpt
+*.safetensors
+*.bin
 .DS_Store
 Thumbs.db

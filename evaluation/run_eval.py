@@ -87,10 +87,10 @@ def compute_fid_art(
     device: torch.device,
 ) -> float:
     act_gen = eval_artfid.get_activations(
-        [str(p) for p in stylized_paths], inc_model, batch_size=len(stylized_paths), device=device, num_workers=0
+        [str(p) for p in stylized_paths], inc_model, batch_size=1, device=device, num_workers=0
     )
     act_sty = eval_artfid.get_activations(
-        [str(p) for p in style_paths], inc_model, batch_size=len(style_paths), device=device, num_workers=0
+        [str(p) for p in style_paths], inc_model, batch_size=1, device=device, num_workers=0
     )
     mu1, sigma1 = np.mean(act_gen, axis=0), np.cov(act_gen, rowvar=False)
     mu2, sigma2 = np.mean(act_sty, axis=0), np.cov(act_sty, rowvar=False)

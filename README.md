@@ -49,6 +49,36 @@ Group `FID_art` / `ArtFID` across `{r01, r02, r03}` (`n=3`, workflow verificatio
 
 ---
 
+## Extension 1: 10 MS-COCO × 5 WikiArt = 50 Pairs (Gatys)
+
+`data/coco_wikiart/` (sources in `SOURCES_10x5.md`), run with `src/run_coco_wikiart_batch.py` (`max_side=256`, 1000 steps, $\lambda=2\times10^5$): 494.69 s total, 9.87 s/pair, peak VRAM 473.82 MiB.
+
+![COCO x WikiArt grid](figures/fig10_coco_wikiart_grid.png)
+
+## Extension 2 (Challenge): StyleID Diffusion Style Transfer (`optional/styleid/`)
+
+Isolated environment (`optional/styleid/.venv`), Stable Diffusion v1.4 in `fp16`, 50-step DDIM inversion, self-attention K/V injection at decoder layers `[7..11]`, with the 1500 MiB/image (Q,K,V) cache offloaded to CPU. **Fits in 8 GB VRAM: peak 2678.92 MiB allocated / 3444.00 MiB reserved, no OOM.** Results table kept separate from the Gatys tables above (Diffusers implementation, not numerically identical to upstream CompVis code).
+
+![Gatys vs StyleID](figures/fig11_styleid_comparison.png)
+
+| Set | n | LPIPS ↓ | CFSD ↓ | FID_art ↓ | ArtFID ↓ |
+|---|---:|---:|---:|---:|---:|
+| Gatys COCO×WikiArt (256px) | 50 | 0.4315 | 0.1939 | 32.9515 | 48.6021 |
+| StyleID COCO×WikiArt (512px, γ=0.75) | 50 | 0.4538 | 0.3848 | 31.4766 | 47.2161 |
+| StyleID core C1–S1/S2/S3 (512px) | 3 | 0.4609 | 1.4356 | 47.9932 | 71.5735 |
+
+Note: CFSD grows with feature-map patch count, so it is not directly comparable between 256px and 512px.
+
+```powershell
+.\.venv\Scripts\python.exe src\download_coco_wikiart.py
+.\.venv\Scripts\python.exe src\run_coco_wikiart_batch.py
+python optional\styleid\src\download_sd14.py   # inside optional/styleid/.venv
+python optional\styleid\src\run_styleid_8gb.py  # inside optional/styleid/.venv
+.\.venv\Scripts\python.exe evaluation\run_eval_extensions.py
+```
+
+---
+
 ## Repository Structure
 
 ```text
@@ -56,7 +86,8 @@ gatys-style-lab/
 ├── configs/                # env_info.json, matrix_9runs.json
 ├── data/                   # raw/ public-domain images, processed/ 400x267 PNGs, manifest.json, SOURCES.md
 ├── evaluation/             # run_eval.py, vendored styleid_eval/, pair_manifest.json, results/
-├── figures/                # 9 publication-ready report figures (300 DPI)
+├── figures/                # 11 report figures (180 DPI)
+├── optional/styleid/       # isolated StyleID (SD1.4 fp16) task, src/ results/
 ├── report/                 # 实验二-图像风格迁移实验报告.md (complete 12-page report draft)
 ├── runs/                   # sanity_check, bench_cache, calibration_r01_lam1000, and r01..r09 logs & snapshots
 ├── src/                    # Core pipeline (preprocess, vgg_features, losses, feature_viz, train, run_matrix, make_figures)

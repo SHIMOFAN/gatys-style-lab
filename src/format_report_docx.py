@@ -249,8 +249,8 @@ def format_docx(docx_path: Path) -> dict:
             p.paragraph_format.space_before = Pt(4)
             p.paragraph_format.space_after = Pt(2)
             p.paragraph_format.keep_with_next = True
-            max_w_emu = int(Cm(15.2))
-            max_h_emu = int(Cm(11.8))
+            max_w_emu = int(Cm(13.8))
+            max_h_emu = int(Cm(6.8))
             for dr in drawings:
                 extent = dr.find(".//" + qn("wp:extent"))
                 if extent is not None:

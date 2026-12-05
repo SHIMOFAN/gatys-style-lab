@@ -97,7 +97,7 @@ def make_fig1_pipeline(out_path: Path) -> None:
             ha="center", va="center", fontsize=9.5, color="#C0392B", fontweight="bold")
 
     ax.set_title("课程版 Gatys 神经风格迁移计算图与梯度传播路径", fontsize=12.5, fontweight="bold", pad=8)
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -130,7 +130,7 @@ def make_fig2_three_styles(runs_dir: Path, out_path: Path) -> None:
                 ax.set_ylabel(label, fontsize=9.5, fontweight="bold")
 
     fig.suptitle("不同艺术风格迁移结果对比（内容初始化，λ=2×10^5，2000 步）", fontsize=12.5, fontweight="bold")
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -155,7 +155,7 @@ def make_fig3_three_inits(runs_dir: Path, out_path: Path) -> None:
                 ax.set_ylabel(label, fontsize=9.5, fontweight="bold")
 
     fig.suptitle("三种初始化方式在迭代过程中的视觉演化对比（C1–S1，λ=2×10^5）", fontsize=12.5, fontweight="bold")
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -182,7 +182,7 @@ def make_fig4_init_losses(runs_dir: Path, out_path: Path) -> None:
             ax.grid(True, alpha=0.3, linestyle="--")
     axes.flat[0].legend(fontsize=9)
     fig.suptitle("三种初始化方式的四项损失收敛曲线（对数纵轴，对应 TensorBoard 记录）", fontsize=12.5, fontweight="bold")
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -208,7 +208,7 @@ def make_fig5_style_weights(runs_dir: Path, out_path: Path) -> None:
         axes[1, c].set_yticks([])
 
     fig.suptitle("风格权重 λ 控制变量对比（C1–S1，内容初始化，2000 步）", fontsize=12.5, fontweight="bold")
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -244,7 +244,7 @@ def make_fig6_iterations(runs_dir: Path, out_path: Path) -> None:
         ax.grid(True, alpha=0.3, linestyle="--")
 
     fig.suptitle("基线实验 (r01) 不同迭代步数的视觉演化与四项损失曲线", fontsize=12.5, fontweight="bold")
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -269,7 +269,7 @@ def make_fig7_content_layers(runs_dir: Path, out_path: Path) -> None:
         axes[1, c].set_yticks([])
 
     fig.suptitle("内容特征层选择对比（C1–S1，λ=2×10^5，2000 步）", fontsize=12.5, fontweight="bold")
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -310,7 +310,7 @@ def make_fig8_features_combined(runs_dir: Path, out_path: Path) -> None:
         fontsize=12.5,
         fontweight="bold",
     )
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -344,7 +344,105 @@ def make_fig9_failure_case(runs_dir: Path, out_path: Path) -> None:
     axes[2, 0].set_ylabel("局部2：台阶与人群细节", fontsize=9.5, fontweight="bold")
 
     fig.suptitle("典型不理想区域与失败案例局部对比（相同图对 C1–S1）", fontsize=12.5, fontweight="bold")
-    fig.savefig(out_path, dpi=300, bbox_inches="tight")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
+    plt.close(fig)
+
+
+def make_fig10_coco_wikiart_grid(root: Path, out_path: Path) -> None:
+    c_indices = [1, 2, 6]
+    s_indices = [1, 2, 3, 4, 5]
+    style_names = ["S1: Bruegel", "S2: Millais", "S3: Miro", "S4: Ciurlionis", "S5: Mondrian"]
+
+    fig, axes = plt.subplots(len(c_indices) + 1, len(s_indices) + 1, figsize=(13.6, 8.0), constrained_layout=True)
+    axes[0, 0].text(0.5, 0.5, "MS-COCO 内容图\n×\nWikiArt 风格图", ha="center", va="center", fontsize=10, fontweight="bold")
+    axes[0, 0].axis("off")
+
+    for col_i, (sj, sname) in enumerate(zip(s_indices, style_names), start=1):
+        sp = root / "data" / "coco_wikiart" / "processed_256" / "style" / f"s{sj:02d}.png"
+        axes[0, col_i].imshow(load_img(sp))
+        axes[0, col_i].set_title(sname, fontsize=9.5, fontweight="bold")
+        axes[0, col_i].set_xticks([])
+        axes[0, col_i].set_yticks([])
+
+    for row_i, ci in enumerate(c_indices, start=1):
+        cp = root / "data" / "coco_wikiart" / "processed_256" / "content" / f"c{ci:02d}.png"
+        axes[row_i, 0].imshow(load_img(cp))
+        axes[row_i, 0].set_ylabel(f"COCO_{ci:02d}", fontsize=9.5, fontweight="bold")
+        axes[row_i, 0].set_xticks([])
+        axes[row_i, 0].set_yticks([])
+        for col_i, sj in enumerate(s_indices, start=1):
+            gp = root / "runs" / "coco_wikiart_50" / "images" / f"c{ci:02d}_s{sj:02d}.png"
+            axes[row_i, col_i].imshow(load_img(gp))
+            axes[row_i, col_i].set_xticks([])
+            axes[row_i, col_i].set_yticks([])
+
+    fig.suptitle("MS-COCO（10张）× WikiArt（5张）扩展实验代表性结果网格（Gatys 五层，256px，1000步）", fontsize=12, fontweight="bold")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
+    plt.close(fig)
+
+
+def make_fig11_styleid_comparison(root: Path, out_path: Path) -> None:
+    rows = [
+        (
+            "C1–S1 (北斋)",
+            root / "optional/styleid/results/core_pairs/inputs_512/c1_512.png",
+            root / "optional/styleid/results/core_pairs/inputs_512/s1_512.png",
+            root / "runs/r01_c1_s1_init-content_lam2e5_c5/images/step_2000.png",
+            root / "optional/styleid/results/core_pairs/stylized/c1_s1_g75.png",
+            root / "optional/styleid/results/core_pairs/stylized/c1_s1_g30.png",
+        ),
+        (
+            "C1–S2 (修拉)",
+            root / "optional/styleid/results/core_pairs/inputs_512/c1_512.png",
+            root / "optional/styleid/results/core_pairs/inputs_512/s2_512.png",
+            root / "runs/r02_c1_s2_init-content_lam2e5_c5/images/step_2000.png",
+            root / "optional/styleid/results/core_pairs/stylized/c1_s2_g75.png",
+            None,
+        ),
+        (
+            "C1–S3 (梵高)",
+            root / "optional/styleid/results/core_pairs/inputs_512/c1_512.png",
+            root / "optional/styleid/results/core_pairs/inputs_512/s3_512.png",
+            root / "runs/r03_c1_s3_init-content_lam2e5_c5/images/step_2000.png",
+            root / "optional/styleid/results/core_pairs/stylized/c1_s3_g75.png",
+            None,
+        ),
+    ]
+    col_titles = [
+        "内容图 (512×512 中心裁剪)",
+        "风格图 (512×512 中心裁剪)",
+        "Gatys VGG19 (400×267)",
+        "StyleID SD1.4 (512×512, γ=0.75)",
+        "StyleID 高风格 (γ=0.30) / COCO样本",
+    ]
+    fig, axes = plt.subplots(3, 5, figsize=(14.0, 7.6), constrained_layout=True)
+    for r_idx, (label, cp, sp, gp, s75, s30) in enumerate(rows):
+        imgs = [load_img(cp), load_img(sp), load_img(gp), load_img(s75)]
+        if s30 is not None:
+            imgs.append(load_img(s30))
+        else:
+            # Show a representative COCO x WikiArt StyleID result in col 5 for rows 2 & 3
+            cw_path = (
+                root / "optional/styleid/results/coco_wikiart_50/images/c02_s01.png"
+                if r_idx == 1
+                else root / "optional/styleid/results/coco_wikiart_50/images/c06_s05.png"
+            )
+            imgs.append(load_img(cw_path))
+
+        for c_idx, im in enumerate(imgs):
+            ax = axes[r_idx, c_idx]
+            ax.imshow(im)
+            ax.set_xticks([])
+            ax.set_yticks([])
+            if r_idx == 0:
+                ax.set_title(col_titles[c_idx], fontsize=9.2, fontweight="bold")
+            if c_idx == 0:
+                ax.set_ylabel(label, fontsize=9.5, fontweight="bold")
+            if c_idx == 4 and s30 is None:
+                ax.set_xlabel("COCO_02×Bruegel" if r_idx == 1 else "COCO_06×Mondrian", fontsize=8.5)
+
+    fig.suptitle("VGG19 优化方法（Gatys）与扩散模型注意力注入（StyleID SD1.4 fp16）定性对比", fontsize=12, fontweight="bold")
+    fig.savefig(out_path, dpi=180, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -363,7 +461,11 @@ def main() -> None:
     make_fig7_content_layers(runs_dir, fig_dir / "fig7_content_layers.png")
     make_fig8_features_combined(runs_dir, fig_dir / "fig8_feature_maps_r01.png")
     make_fig9_failure_case(runs_dir, fig_dir / "fig9_failure_case.png")
-    print("Generated all 9 figures in figures/")
+    if (root / "runs" / "coco_wikiart_50" / "batch_summary.json").exists():
+        make_fig10_coco_wikiart_grid(root, fig_dir / "fig10_coco_wikiart_grid.png")
+    if (root / "optional" / "styleid" / "results" / "styleid_run_summary.json").exists():
+        make_fig11_styleid_comparison(root, fig_dir / "fig11_styleid_comparison.png")
+    print("Generated all figures in figures/")
 
 
 if __name__ == "__main__":

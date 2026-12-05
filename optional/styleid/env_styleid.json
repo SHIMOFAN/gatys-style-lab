@@ -1,0 +1,26 @@
+{
+  "python": "3.12.7",
+  "torch": "2.14.1+cu126",
+  "diffusers": "0.43.0",
+  "transformers": "5.26.0",
+  "cuda_version": "12.6",
+  "cuda_available": true,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "model_id": "CompVis/stable-diffusion-v1-4",
+  "revision": "fp16-cast",
+  "dtype": "torch.float16",
+  "native_resolution": [
+    512,
+    512
+  ],
+  "ddim_steps": 50,
+  "injection_layers": [
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "cpu_offload_qkv_cache": true,
+  "model_load_sec": 2.45
+}

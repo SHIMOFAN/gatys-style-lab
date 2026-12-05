@@ -1,0 +1,1020 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "max_side": 256,
+  "total_steps": 1000,
+  "style_weight": 200000.0,
+  "optimizer": "Adam",
+  "lr": 0.003,
+  "betas": [
+    0.5,
+    0.999
+  ],
+  "seed": 2026,
+  "num_pairs": 50,
+  "batch_wall_sec": 494.69,
+  "mean_pair_pure_sec": 9.87,
+  "mean_step_ms": 9.87,
+  "peak_memory_allocated_mib": 473.82,
+  "pairs": [
+    {
+      "pair_id": "c01_s01",
+      "content_key": "COCO_01",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c01.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c01_s01.png",
+      "pure_optim_sec": 9.8368,
+      "avg_step_ms": 9.8368,
+      "final_losses": {
+        "content": 394.6734619140625,
+        "style_raw": 0.0009055884438566864,
+        "style_weighted": 181.11769104003906,
+        "total": 575.7911376953125
+      }
+    },
+    {
+      "pair_id": "c01_s02",
+      "content_key": "COCO_01",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c01.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c01_s02.png",
+      "pure_optim_sec": 9.7097,
+      "avg_step_ms": 9.7097,
+      "final_losses": {
+        "content": 177.48826599121094,
+        "style_raw": 0.0003975934232585132,
+        "style_weighted": 79.51868438720703,
+        "total": 257.0069580078125
+      }
+    },
+    {
+      "pair_id": "c01_s03",
+      "content_key": "COCO_01",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c01.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c01_s03.png",
+      "pure_optim_sec": 9.6839,
+      "avg_step_ms": 9.6839,
+      "final_losses": {
+        "content": 161.15652465820312,
+        "style_raw": 0.0018726035486906767,
+        "style_weighted": 374.5207214355469,
+        "total": 535.67724609375
+      }
+    },
+    {
+      "pair_id": "c01_s04",
+      "content_key": "COCO_01",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c01.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c01_s04.png",
+      "pure_optim_sec": 9.6843,
+      "avg_step_ms": 9.6843,
+      "final_losses": {
+        "content": 169.85577392578125,
+        "style_raw": 0.00039556616684421897,
+        "style_weighted": 79.11323547363281,
+        "total": 248.96900939941406
+      }
+    },
+    {
+      "pair_id": "c01_s05",
+      "content_key": "COCO_01",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c01.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c01_s05.png",
+      "pure_optim_sec": 9.6606,
+      "avg_step_ms": 9.6606,
+      "final_losses": {
+        "content": 189.2321319580078,
+        "style_raw": 0.0010490445420145988,
+        "style_weighted": 209.8089141845703,
+        "total": 399.0410461425781
+      }
+    },
+    {
+      "pair_id": "c02_s01",
+      "content_key": "COCO_02",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c02.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c02_s01.png",
+      "pure_optim_sec": 9.2004,
+      "avg_step_ms": 9.2004,
+      "final_losses": {
+        "content": 214.42007446289062,
+        "style_raw": 0.00070369360037148,
+        "style_weighted": 140.7387237548828,
+        "total": 355.1588134765625
+      }
+    },
+    {
+      "pair_id": "c02_s02",
+      "content_key": "COCO_02",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c02.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c02_s02.png",
+      "pure_optim_sec": 9.2054,
+      "avg_step_ms": 9.2054,
+      "final_losses": {
+        "content": 107.71807861328125,
+        "style_raw": 0.0002399073855485767,
+        "style_weighted": 47.981475830078125,
+        "total": 155.69955444335938
+      }
+    },
+    {
+      "pair_id": "c02_s03",
+      "content_key": "COCO_02",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c02.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c02_s03.png",
+      "pure_optim_sec": 9.2058,
+      "avg_step_ms": 9.2058,
+      "final_losses": {
+        "content": 174.627685546875,
+        "style_raw": 0.0008251246181316674,
+        "style_weighted": 165.02491760253906,
+        "total": 339.652587890625
+      }
+    },
+    {
+      "pair_id": "c02_s04",
+      "content_key": "COCO_02",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c02.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c02_s04.png",
+      "pure_optim_sec": 9.2065,
+      "avg_step_ms": 9.2065,
+      "final_losses": {
+        "content": 129.538818359375,
+        "style_raw": 0.0003296874347142875,
+        "style_weighted": 65.93748474121094,
+        "total": 195.47630310058594
+      }
+    },
+    {
+      "pair_id": "c02_s05",
+      "content_key": "COCO_02",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c02.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c02_s05.png",
+      "pure_optim_sec": 9.1955,
+      "avg_step_ms": 9.1955,
+      "final_losses": {
+        "content": 288.2272644042969,
+        "style_raw": 0.0013954290188848972,
+        "style_weighted": 279.0858154296875,
+        "total": 567.3131103515625
+      }
+    },
+    {
+      "pair_id": "c03_s01",
+      "content_key": "COCO_03",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        196,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c03.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c03_s01.png",
+      "pure_optim_sec": 10.4276,
+      "avg_step_ms": 10.4276,
+      "final_losses": {
+        "content": 177.40255737304688,
+        "style_raw": 0.0005217900034040213,
+        "style_weighted": 104.35800170898438,
+        "total": 281.76055908203125
+      }
+    },
+    {
+      "pair_id": "c03_s02",
+      "content_key": "COCO_03",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        196,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c03.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c03_s02.png",
+      "pure_optim_sec": 10.4165,
+      "avg_step_ms": 10.4165,
+      "final_losses": {
+        "content": 262.259033203125,
+        "style_raw": 0.0002868587907869369,
+        "style_weighted": 57.37175750732422,
+        "total": 319.63079833984375
+      }
+    },
+    {
+      "pair_id": "c03_s03",
+      "content_key": "COCO_03",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        196,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c03.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c03_s03.png",
+      "pure_optim_sec": 10.4348,
+      "avg_step_ms": 10.4348,
+      "final_losses": {
+        "content": 273.5481872558594,
+        "style_raw": 0.0025699951220303774,
+        "style_weighted": 513.9990234375,
+        "total": 787.5472412109375
+      }
+    },
+    {
+      "pair_id": "c03_s04",
+      "content_key": "COCO_03",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        196,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c03.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c03_s04.png",
+      "pure_optim_sec": 10.4289,
+      "avg_step_ms": 10.4289,
+      "final_losses": {
+        "content": 233.488525390625,
+        "style_raw": 0.00041935662738978863,
+        "style_weighted": 83.87132263183594,
+        "total": 317.35986328125
+      }
+    },
+    {
+      "pair_id": "c03_s05",
+      "content_key": "COCO_03",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        196,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c03.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c03_s05.png",
+      "pure_optim_sec": 10.42,
+      "avg_step_ms": 10.42,
+      "final_losses": {
+        "content": 359.9180908203125,
+        "style_raw": 0.001301357289776206,
+        "style_weighted": 260.2714538574219,
+        "total": 620.1895751953125
+      }
+    },
+    {
+      "pair_id": "c04_s01",
+      "content_key": "COCO_04",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c04.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c04_s01.png",
+      "pure_optim_sec": 9.6675,
+      "avg_step_ms": 9.6675,
+      "final_losses": {
+        "content": 326.6072998046875,
+        "style_raw": 0.007677705492824316,
+        "style_weighted": 1535.5411376953125,
+        "total": 1862.1484375
+      }
+    },
+    {
+      "pair_id": "c04_s02",
+      "content_key": "COCO_04",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c04.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c04_s02.png",
+      "pure_optim_sec": 9.6659,
+      "avg_step_ms": 9.6659,
+      "final_losses": {
+        "content": 263.48895263671875,
+        "style_raw": 0.0003139830660074949,
+        "style_weighted": 62.79661178588867,
+        "total": 326.2855529785156
+      }
+    },
+    {
+      "pair_id": "c04_s03",
+      "content_key": "COCO_04",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c04.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c04_s03.png",
+      "pure_optim_sec": 9.6539,
+      "avg_step_ms": 9.6539,
+      "final_losses": {
+        "content": 349.868896484375,
+        "style_raw": 0.0026281909085810184,
+        "style_weighted": 525.63818359375,
+        "total": 875.507080078125
+      }
+    },
+    {
+      "pair_id": "c04_s04",
+      "content_key": "COCO_04",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c04.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c04_s04.png",
+      "pure_optim_sec": 9.6708,
+      "avg_step_ms": 9.6708,
+      "final_losses": {
+        "content": 273.9558410644531,
+        "style_raw": 0.0005412516184151173,
+        "style_weighted": 108.25032043457031,
+        "total": 382.2061767578125
+      }
+    },
+    {
+      "pair_id": "c04_s05",
+      "content_key": "COCO_04",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        256,
+        192
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c04.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c04_s05.png",
+      "pure_optim_sec": 9.6771,
+      "avg_step_ms": 9.6771,
+      "final_losses": {
+        "content": 466.3045654296875,
+        "style_raw": 0.0016290431376546621,
+        "style_weighted": 325.8086242675781,
+        "total": 792.1131591796875
+      }
+    },
+    {
+      "pair_id": "c05_s01",
+      "content_key": "COCO_05",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        256,
+        199
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c05.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c05_s01.png",
+      "pure_optim_sec": 10.4684,
+      "avg_step_ms": 10.4684,
+      "final_losses": {
+        "content": 279.39935302734375,
+        "style_raw": 0.0007205692818388343,
+        "style_weighted": 144.11386108398438,
+        "total": 423.5132141113281
+      }
+    },
+    {
+      "pair_id": "c05_s02",
+      "content_key": "COCO_05",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        256,
+        199
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c05.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c05_s02.png",
+      "pure_optim_sec": 10.3553,
+      "avg_step_ms": 10.3553,
+      "final_losses": {
+        "content": 71.10771942138672,
+        "style_raw": 0.00017964348080568016,
+        "style_weighted": 35.92869567871094,
+        "total": 107.03641510009766
+      }
+    },
+    {
+      "pair_id": "c05_s03",
+      "content_key": "COCO_05",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        256,
+        199
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c05.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c05_s03.png",
+      "pure_optim_sec": 10.3153,
+      "avg_step_ms": 10.3153,
+      "final_losses": {
+        "content": 157.95103454589844,
+        "style_raw": 0.0010227073216810822,
+        "style_weighted": 204.5414581298828,
+        "total": 362.49249267578125
+      }
+    },
+    {
+      "pair_id": "c05_s04",
+      "content_key": "COCO_05",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        256,
+        199
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c05.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c05_s04.png",
+      "pure_optim_sec": 10.3878,
+      "avg_step_ms": 10.3878,
+      "final_losses": {
+        "content": 120.95465087890625,
+        "style_raw": 0.0002549612254370004,
+        "style_weighted": 50.992244720458984,
+        "total": 171.9468994140625
+      }
+    },
+    {
+      "pair_id": "c05_s05",
+      "content_key": "COCO_05",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        256,
+        199
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c05.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c05_s05.png",
+      "pure_optim_sec": 10.3973,
+      "avg_step_ms": 10.3973,
+      "final_losses": {
+        "content": 299.35009765625,
+        "style_raw": 0.0011128174373880029,
+        "style_weighted": 222.56349182128906,
+        "total": 521.91357421875
+      }
+    },
+    {
+      "pair_id": "c06_s01",
+      "content_key": "COCO_06",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c06.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c06_s01.png",
+      "pure_optim_sec": 9.1126,
+      "avg_step_ms": 9.1126,
+      "final_losses": {
+        "content": 182.57266235351562,
+        "style_raw": 0.0006239201175048947,
+        "style_weighted": 124.78402709960938,
+        "total": 307.356689453125
+      }
+    },
+    {
+      "pair_id": "c06_s02",
+      "content_key": "COCO_06",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c06.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c06_s02.png",
+      "pure_optim_sec": 9.7593,
+      "avg_step_ms": 9.7593,
+      "final_losses": {
+        "content": 145.18350219726562,
+        "style_raw": 0.0002664157364051789,
+        "style_weighted": 53.283145904541016,
+        "total": 198.46664428710938
+      }
+    },
+    {
+      "pair_id": "c06_s03",
+      "content_key": "COCO_06",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c06.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c06_s03.png",
+      "pure_optim_sec": 9.1805,
+      "avg_step_ms": 9.1805,
+      "final_losses": {
+        "content": 246.81947326660156,
+        "style_raw": 0.0023846288677304983,
+        "style_weighted": 476.92578125,
+        "total": 723.7452392578125
+      }
+    },
+    {
+      "pair_id": "c06_s04",
+      "content_key": "COCO_06",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c06.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c06_s04.png",
+      "pure_optim_sec": 9.1822,
+      "avg_step_ms": 9.1822,
+      "final_losses": {
+        "content": 196.62892150878906,
+        "style_raw": 0.0004184987919870764,
+        "style_weighted": 83.69976043701172,
+        "total": 280.32867431640625
+      }
+    },
+    {
+      "pair_id": "c06_s05",
+      "content_key": "COCO_06",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        256,
+        171
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c06.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c06_s05.png",
+      "pure_optim_sec": 9.1959,
+      "avg_step_ms": 9.1959,
+      "final_losses": {
+        "content": 316.35064697265625,
+        "style_raw": 0.0015290203737094998,
+        "style_weighted": 305.8040771484375,
+        "total": 622.1547241210938
+      }
+    },
+    {
+      "pair_id": "c07_s01",
+      "content_key": "COCO_07",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c07.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c07_s01.png",
+      "pure_optim_sec": 9.6612,
+      "avg_step_ms": 9.6612,
+      "final_losses": {
+        "content": 282.3138122558594,
+        "style_raw": 0.0007760580047033727,
+        "style_weighted": 155.2115936279297,
+        "total": 437.525390625
+      }
+    },
+    {
+      "pair_id": "c07_s02",
+      "content_key": "COCO_07",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c07.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c07_s02.png",
+      "pure_optim_sec": 9.6623,
+      "avg_step_ms": 9.6623,
+      "final_losses": {
+        "content": 367.7005920410156,
+        "style_raw": 0.0004981672391295433,
+        "style_weighted": 99.6334457397461,
+        "total": 467.33404541015625
+      }
+    },
+    {
+      "pair_id": "c07_s03",
+      "content_key": "COCO_07",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c07.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c07_s03.png",
+      "pure_optim_sec": 9.6664,
+      "avg_step_ms": 9.6664,
+      "final_losses": {
+        "content": 352.6846618652344,
+        "style_raw": 0.002632385352626443,
+        "style_weighted": 526.47705078125,
+        "total": 879.1617431640625
+      }
+    },
+    {
+      "pair_id": "c07_s04",
+      "content_key": "COCO_07",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c07.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c07_s04.png",
+      "pure_optim_sec": 9.6543,
+      "avg_step_ms": 9.6543,
+      "final_losses": {
+        "content": 325.0521240234375,
+        "style_raw": 0.0005442971596494317,
+        "style_weighted": 108.85942840576172,
+        "total": 433.91156005859375
+      }
+    },
+    {
+      "pair_id": "c07_s05",
+      "content_key": "COCO_07",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c07.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c07_s05.png",
+      "pure_optim_sec": 9.6744,
+      "avg_step_ms": 9.6744,
+      "final_losses": {
+        "content": 339.6463928222656,
+        "style_raw": 0.0012279028305783868,
+        "style_weighted": 245.58056640625,
+        "total": 585.2269287109375
+      }
+    },
+    {
+      "pair_id": "c08_s01",
+      "content_key": "COCO_08",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        170,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c08.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c08_s01.png",
+      "pure_optim_sec": 9.1745,
+      "avg_step_ms": 9.1745,
+      "final_losses": {
+        "content": 270.5896301269531,
+        "style_raw": 0.0010299248388037086,
+        "style_weighted": 205.98497009277344,
+        "total": 476.5745849609375
+      }
+    },
+    {
+      "pair_id": "c08_s02",
+      "content_key": "COCO_08",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        170,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c08.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c08_s02.png",
+      "pure_optim_sec": 9.2059,
+      "avg_step_ms": 9.2059,
+      "final_losses": {
+        "content": 97.38343048095703,
+        "style_raw": 0.0002850001328624785,
+        "style_weighted": 57.00002670288086,
+        "total": 154.38345336914062
+      }
+    },
+    {
+      "pair_id": "c08_s03",
+      "content_key": "COCO_08",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        170,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c08.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c08_s03.png",
+      "pure_optim_sec": 9.2131,
+      "avg_step_ms": 9.2131,
+      "final_losses": {
+        "content": 172.84994506835938,
+        "style_raw": 0.0013557368656620383,
+        "style_weighted": 271.1473693847656,
+        "total": 443.997314453125
+      }
+    },
+    {
+      "pair_id": "c08_s04",
+      "content_key": "COCO_08",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        170,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c08.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c08_s04.png",
+      "pure_optim_sec": 9.1945,
+      "avg_step_ms": 9.1945,
+      "final_losses": {
+        "content": 123.56468200683594,
+        "style_raw": 0.0003577617462724447,
+        "style_weighted": 71.55235290527344,
+        "total": 195.11703491210938
+      }
+    },
+    {
+      "pair_id": "c08_s05",
+      "content_key": "COCO_08",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        170,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c08.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c08_s05.png",
+      "pure_optim_sec": 9.1251,
+      "avg_step_ms": 9.1251,
+      "final_losses": {
+        "content": 274.73480224609375,
+        "style_raw": 0.001144502079114318,
+        "style_weighted": 228.90042114257812,
+        "total": 503.6352233886719
+      }
+    },
+    {
+      "pair_id": "c09_s01",
+      "content_key": "COCO_09",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c09.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c09_s01.png",
+      "pure_optim_sec": 9.6324,
+      "avg_step_ms": 9.6324,
+      "final_losses": {
+        "content": 197.62533569335938,
+        "style_raw": 0.0007761685410514474,
+        "style_weighted": 155.23370361328125,
+        "total": 352.8590393066406
+      }
+    },
+    {
+      "pair_id": "c09_s02",
+      "content_key": "COCO_09",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c09.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c09_s02.png",
+      "pure_optim_sec": 9.6436,
+      "avg_step_ms": 9.6436,
+      "final_losses": {
+        "content": 233.50306701660156,
+        "style_raw": 0.0003010046493727714,
+        "style_weighted": 60.200931549072266,
+        "total": 293.7040100097656
+      }
+    },
+    {
+      "pair_id": "c09_s03",
+      "content_key": "COCO_09",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c09.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c09_s03.png",
+      "pure_optim_sec": 9.6358,
+      "avg_step_ms": 9.6358,
+      "final_losses": {
+        "content": 249.1365509033203,
+        "style_raw": 0.0020645649638026953,
+        "style_weighted": 412.9129943847656,
+        "total": 662.049560546875
+      }
+    },
+    {
+      "pair_id": "c09_s04",
+      "content_key": "COCO_09",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c09.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c09_s04.png",
+      "pure_optim_sec": 9.566,
+      "avg_step_ms": 9.566,
+      "final_losses": {
+        "content": 187.87173461914062,
+        "style_raw": 0.00038458697963505983,
+        "style_weighted": 76.91739654541016,
+        "total": 264.78912353515625
+      }
+    },
+    {
+      "pair_id": "c09_s05",
+      "content_key": "COCO_09",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        192,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c09.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c09_s05.png",
+      "pure_optim_sec": 9.886,
+      "avg_step_ms": 9.886,
+      "final_losses": {
+        "content": 301.8605651855469,
+        "style_raw": 0.0010664459550753236,
+        "style_weighted": 213.2891845703125,
+        "total": 515.1497802734375
+      }
+    },
+    {
+      "pair_id": "c10_s01",
+      "content_key": "COCO_10",
+      "style_key": "WIKI_01",
+      "image_wh": [
+        223,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c10.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s01.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c10_s01.png",
+      "pure_optim_sec": 11.5998,
+      "avg_step_ms": 11.5998,
+      "final_losses": {
+        "content": 177.3795166015625,
+        "style_raw": 0.0005784040549769998,
+        "style_weighted": 115.6808090209961,
+        "total": 293.0603332519531
+      }
+    },
+    {
+      "pair_id": "c10_s02",
+      "content_key": "COCO_10",
+      "style_key": "WIKI_02",
+      "image_wh": [
+        223,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c10.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c10_s02.png",
+      "pure_optim_sec": 11.7742,
+      "avg_step_ms": 11.7742,
+      "final_losses": {
+        "content": 230.77061462402344,
+        "style_raw": 0.0002456011716276407,
+        "style_weighted": 49.120235443115234,
+        "total": 279.8908386230469
+      }
+    },
+    {
+      "pair_id": "c10_s03",
+      "content_key": "COCO_10",
+      "style_key": "WIKI_03",
+      "image_wh": [
+        223,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c10.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s03.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c10_s03.png",
+      "pure_optim_sec": 11.5051,
+      "avg_step_ms": 11.5051,
+      "final_losses": {
+        "content": 262.27728271484375,
+        "style_raw": 0.0023357942700386047,
+        "style_weighted": 467.1588439941406,
+        "total": 729.4361572265625
+      }
+    },
+    {
+      "pair_id": "c10_s04",
+      "content_key": "COCO_10",
+      "style_key": "WIKI_04",
+      "image_wh": [
+        223,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c10.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s04.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c10_s04.png",
+      "pure_optim_sec": 11.3074,
+      "avg_step_ms": 11.3074,
+      "final_losses": {
+        "content": 200.244384765625,
+        "style_raw": 0.00038073703763075173,
+        "style_weighted": 76.14740753173828,
+        "total": 276.39178466796875
+      }
+    },
+    {
+      "pair_id": "c10_s05",
+      "content_key": "COCO_10",
+      "style_key": "WIKI_05",
+      "image_wh": [
+        223,
+        256
+      ],
+      "content_proc": "data/coco_wikiart/processed_256/content/c10.png",
+      "style_ref": "data/coco_wikiart/processed_256/style/s05.png",
+      "stylized_path": "runs/coco_wikiart_50/images/c10_s05.png",
+      "pure_optim_sec": 11.3102,
+      "avg_step_ms": 11.3102,
+      "final_losses": {
+        "content": 339.0210876464844,
+        "style_raw": 0.001256132498383522,
+        "style_weighted": 251.22650146484375,
+        "total": 590.24755859375
+      }
+    }
+  ]
+}

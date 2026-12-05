@@ -1,0 +1,20 @@
+{
+  "pair_id": "c05_s02",
+  "content_key": "COCO_05",
+  "style_key": "WIKI_02",
+  "image_wh": [
+    256,
+    199
+  ],
+  "content_proc": "data/coco_wikiart/processed_256/content/c05.png",
+  "style_ref": "data/coco_wikiart/processed_256/style/s02.png",
+  "stylized_path": "runs/coco_wikiart_50/images/c05_s02.png",
+  "pure_optim_sec": 10.3553,
+  "avg_step_ms": 10.3553,
+  "final_losses": {
+    "content": 71.10771942138672,
+    "style_raw": 0.00017964348080568016,
+    "style_weighted": 35.92869567871094,
+    "total": 107.03641510009766
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "retrieved_date": "2026-12-05",
+  "seed": 2026,
+  "content": [
+    {
+      "key": "COCO_01",
+      "coco_id": 10995,
+      "source_url": "http://images.cocodataset.org/val2017/000000010995.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        640,
+        480
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_01_000000010995.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_02",
+      "coco_id": 23034,
+      "source_url": "http://images.cocodataset.org/val2017/000000023034.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        640,
+        427
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_02_000000023034.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_03",
+      "coco_id": 128748,
+      "source_url": "http://images.cocodataset.org/val2017/000000128748.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        491,
+        640
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_03_000000128748.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_04",
+      "coco_id": 173004,
+      "source_url": "http://images.cocodataset.org/val2017/000000173004.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        640,
+        480
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_04_000000173004.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_05",
+      "coco_id": 194506,
+      "source_url": "http://images.cocodataset.org/val2017/000000194506.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        640,
+        498
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_05_000000194506.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_06",
+      "coco_id": 214539,
+      "source_url": "http://images.cocodataset.org/val2017/000000214539.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        640,
+        427
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_06_000000214539.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_07",
+      "coco_id": 226111,
+      "source_url": "http://images.cocodataset.org/val2017/000000226111.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        480,
+        640
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_07_000000226111.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_08",
+      "coco_id": 249550,
+      "source_url": "http://images.cocodataset.org/val2017/000000249550.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        415,
+        625
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_08_000000249550.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_09",
+      "coco_id": 319721,
+      "source_url": "http://images.cocodataset.org/val2017/000000319721.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        480,
+        640
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_09_000000319721.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "COCO_10",
+      "coco_id": 363875,
+      "source_url": "http://images.cocodataset.org/val2017/000000363875.jpg",
+      "dataset": "MS-COCO val2017 (Lin et al., ECCV 2014)",
+      "license": "COCO Terms of Use / Flickr CC",
+      "original_size_wh": [
+        558,
+        640
+      ],
+      "local_raw_path": "data/coco_wikiart/content/coco_10_000000363875.jpg",
+      "retrieved_date": "2026-12-05"
+    }
+  ],
+  "style": [
+    {
+      "key": "WIKI_01",
+      "wikiart_id": "1",
+      "title": "Netherlandish Proverbs",
+      "artist": "Pieter Bruegel the Elder",
+      "year": 1559,
+      "source_url": "https://www.wikiart.org",
+      "direct_image_url": "https://uploads5.wikiart.org/images/pieter-bruegel-the-elder/netherlandish-proverbs-1559.jpg!Large.jpg",
+      "dataset": "WikiArt (Tan et al., TIP 2019)",
+      "license": "Public domain (completed <= 1925)",
+      "original_size_wh": [
+        750,
+        531
+      ],
+      "local_raw_path": "data/coco_wikiart/style/wikiart_01_1.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "WIKI_02",
+      "wikiart_id": "2",
+      "title": "Ophelia",
+      "artist": "John Everett Millais",
+      "year": 1852,
+      "source_url": "https://www.wikiart.org",
+      "direct_image_url": "https://uploads6.wikiart.org/00129/images/john-everett-millais/ophelia.jpg!Large.jpg",
+      "dataset": "WikiArt (Tan et al., TIP 2019)",
+      "license": "Public domain (completed <= 1925)",
+      "original_size_wh": [
+        750,
+        510
+      ],
+      "local_raw_path": "data/coco_wikiart/style/wikiart_02_2.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "WIKI_03",
+      "wikiart_id": "3",
+      "title": "Dancer",
+      "artist": "Joan Miro",
+      "year": 1925,
+      "source_url": "https://www.wikiart.org",
+      "direct_image_url": "https://uploads5.wikiart.org/images/joan-miro/dancer.jpg!Large.jpg",
+      "dataset": "WikiArt (Tan et al., TIP 2019)",
+      "license": "Public domain (completed <= 1925)",
+      "original_size_wh": [
+        453,
+        600
+      ],
+      "local_raw_path": "data/coco_wikiart/style/wikiart_03_3.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "WIKI_04",
+      "wikiart_id": "4",
+      "title": "Castle (Castle Fairy Tale)",
+      "artist": "Mikalojus Konstantinas Ciurlionis",
+      "year": 1909,
+      "source_url": "https://www.wikiart.org",
+      "direct_image_url": "https://uploads3.wikiart.org/images/mikalojus-ciurlionis/castle-castle-fairy-tale-1909.jpg!Large.jpg",
+      "dataset": "WikiArt (Tan et al., TIP 2019)",
+      "license": "Public domain (completed <= 1925)",
+      "original_size_wh": [
+        750,
+        598
+      ],
+      "local_raw_path": "data/coco_wikiart/style/wikiart_04_4.jpg",
+      "retrieved_date": "2026-12-05"
+    },
+    {
+      "key": "WIKI_05",
+      "wikiart_id": "5",
+      "title": "Composition A",
+      "artist": "Piet Mondrian",
+      "year": 1923,
+      "source_url": "https://www.wikiart.org",
+      "direct_image_url": "https://uploads3.wikiart.org/images/piet-mondrian/composition-a-1923.jpg!Large.jpg",
+      "dataset": "WikiArt (Tan et al., TIP 2019)",
+      "license": "Public domain (completed <= 1925)",
+      "original_size_wh": [
+        616,
+        600
+      ],
+      "local_raw_path": "data/coco_wikiart/style/wikiart_05_5.jpg",
+      "retrieved_date": "2026-12-05"
+    }
+  ]
+}
