@@ -10,3 +10,6 @@ optional/styleid/cache/
 *.bin
 .DS_Store
 Thumbs.db
+runs/**/images/*.png
+runs/**/features/*.png
+optional/styleid/results/**/*.png

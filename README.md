@@ -86,7 +86,7 @@ gatys-style-lab/
 ├── evaluation/             # run_eval.py, vendored styleid_eval/, pair_manifest.json, results/
 ├── figures/                # 11 report figures (180 DPI)
 ├── optional/styleid/       # isolated StyleID (SD1.4 fp16) task, src/ results/
-├── runs/                   # sanity_check, bench_cache, calibration_r01_lam1000, and r01..r09 logs & snapshots
+├── runs/                   # sanity_check, bench_cache, calibration_r01_lam1000, and r01..r09 logs & configs
 ├── src/                    # Core pipeline (preprocess, vgg_features, losses, feature_viz, train, run_matrix, make_figures)
 ├── requirements.txt        # Core CUDA PyTorch & visualization dependencies
 └── requirements-eval.txt   # Separate quantitative evaluation dependencies
