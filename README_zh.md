@@ -2,11 +2,7 @@
 
 [English](README.md) | [简体中文](README_zh.md)
 
-**作者**：石墨凡，李西然（东华大学 信息与智能科学学院，上海）
 
-> 基于 PyTorch 与预训练 VGG19 实现五层 Gatys 神经风格迁移系统，包含真实激活前（pre-ReLU）特征提取、外部线性风格权重标定、9 组控制变量实验矩阵、TensorBoard 日志、固定目标缓存测速、10×5 MS-COCO × WikiArt 扩展批处理、ArtFID / LPIPS / CFSD 定量评测，以及独立隔离的 8 GB 显存 StyleID 扩散模型风格迁移挑战任务。
-
----
 
 ## 核心工程实现与特性
 
