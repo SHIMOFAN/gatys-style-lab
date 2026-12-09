@@ -21,17 +21,17 @@
 
 ### 2. Initialization Ablation (Content vs. Style vs. $`U(0,1)`$ Noise)
 | Visual Progression | Four-Loss Convergence Curves (Log Scale) |
-|---|---|
+|:---:|:---:|
 | ![Three Initializations](figures/fig3_three_inits.png) | ![Init Loss Curves](figures/fig4_init_loss_curves.png) |
 
 ### 3. Style Weight $`\lambda`$ & Content Layer Ablations
 | Style Weight $`\lambda \in \{10^4, 2\times 10^5, 5\times 10^6\}`$ | Content Layer (5-layer vs. `conv4_2` vs. `conv2_2`) |
-|---|---|
+|:---:|:---:|
 | ![Style Weights](figures/fig5_style_weights.png) | ![Content Layers](figures/fig7_content_layers.png) |
 
 ### 4. Pre-ReLU Feature Evolution & Failure Case Analysis
 | `r01` Intermediate Feature Maps (`conv1_1`, `conv3_1`, `conv4_1`) | Failure & Suboptimal Regions (`r07`, `r05`, `r08`) |
-|---|---|
+|:---:|:---:|
 | ![Feature Maps](figures/fig8_feature_maps_r01.png) | ![Failure Cases](figures/fig9_failure_case.png) |
 
 ---
@@ -39,7 +39,7 @@
 ## Main 9-Run Quantitative Summary (`400×267`, RTX 4060 Laptop GPU, 2000 Steps)
 
 | Run | Setting | $`L_c`$ | $`L_s`$ (raw) | $`L_{\text{total}}`$ | LPIPS ↓ | CFSD ↓ | Pure Optim (s) | Peak VRAM (MiB) |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | `r01` | C1–S1, Content init, $`\lambda=2\times10^5`$, 5-layer | 293.17 | 0.000636 | 420.29 | 0.3482 | 0.5909 | 43.86 | 436.61 |
 | `r02` | C1–S2, Content init, $`\lambda=2\times10^5`$, 5-layer | 147.09 | 0.000252 | 197.47 | 0.3013 | 0.1424 | 43.64 | 436.42 |
 | `r03` | C1–S3, Content init, $`\lambda=2\times10^5`$, 5-layer | 159.16 | 0.000431 | 245.28 | 0.3266 | 0.1506 | 43.56 | 436.42 |
@@ -72,7 +72,7 @@ Isolated environment (`optional/styleid/.venv`, `diffusers 0.43.0`, `transformer
 ![Gatys vs StyleID](figures/fig11_styleid_comparison.png)
 
 | Set / Config | n | Inversion / Sampling Time | CPU Cache / Peak VRAM | LPIPS ↓ | CFSD ↓ | FID_art ↓ | ArtFID ↓ |
-|---|---:|---|---|---:|---:|---:|---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | `Core_3` (`C1–S1/S2/S3`, $`\gamma=0.75, \tau=1.5`$) | 3 | `5.31 s/img`; `5.90 s/pair` | `1500 MiB/img` / `2678.92 MiB` | `0.4609 ± 0.0346` | `1.4356 ± 0.7793` | `47.9932` | `71.5735` |
 | `Core_HighStyle` (`C1–S1`, $`\gamma=0.30, \tau=1.5`$) | 1 | `reused cache`; `5.93 s` | `1500 MiB/img` / `2678.92 MiB` | `0.5637` | `5.4104` | — | — |
 | `COCO_WikiArt_50` (`10×5`, $`\gamma=0.75, \tau=1.5`$) | 50 (5 styles) | `80.44 s` (`5.36 s`×15); `296.36 s` (`5.93 s/pair`) | `1500 MiB/img` / `2678.92 MiB` | `0.4538 ± 0.1053` | `0.3848 ± 0.3975` | `31.4766` | `47.2161` |
