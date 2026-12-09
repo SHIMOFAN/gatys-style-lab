@@ -86,7 +86,6 @@ gatys-style-lab/
 ├── evaluation/             # run_eval.py, vendored styleid_eval/, pair_manifest.json, results/
 ├── figures/                # 11 report figures (180 DPI)
 ├── optional/styleid/       # isolated StyleID (SD1.4 fp16) task, src/ results/
-├── report/                 # 实验二-图像风格迁移实验报告.md (complete 12-page report draft)
 ├── runs/                   # sanity_check, bench_cache, calibration_r01_lam1000, and r01..r09 logs & snapshots
 ├── src/                    # Core pipeline (preprocess, vgg_features, losses, feature_viz, train, run_matrix, make_figures)
 ├── requirements.txt        # Core CUDA PyTorch & visualization dependencies
@@ -133,7 +132,6 @@ python -m venv .venv
 
 ## Documentation & Attributions
 
-- Full Chinese Experiment Report: [`report/实验二-图像风格迁移实验报告.md`](report/实验二-图像风格迁移实验报告.md)
 - Image Provenance & Licenses: [`data/SOURCES.md`](data/SOURCES.md)
 - Upstream Course Baseline Reference: [`enomotokenji/pytorch-Neural-Style-Transfer`](https://github.com/enomotokenji/pytorch-Neural-Style-Transfer) (`686b683`)
 - Evaluation Protocol Reference: [`jiwoogit/StyleID`](https://github.com/jiwoogit/StyleID) (`d4ea655d`)
