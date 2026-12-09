@@ -2,11 +2,7 @@
 
 [English](README.md) | [简体中文](README_zh.md)
 
-**Authors**: Mofan Shi, Xiran Li (College of Information Science and Technology, Donghua University, Shanghai)
 
-> PyTorch 5-layer VGG19 Gatys Neural Style Transfer implementation with strict pre-ReLU feature extraction, external linear weight calibration, full 9-run ablation matrix, TensorBoard logging, target caching benchmark, 50-pair MS-COCO × WikiArt extension, ArtFID / LPIPS / CFSD evaluation, and an isolated 8 GB VRAM StyleID diffusion challenge task.
-
----
 
 ## Highlights & Engineering Guarantees
 
